@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.awkh1314/awkh-mcp-personal",
+  "title": "AWKH MCP Personal",
+  "description": "Local, read-only device diagnostics and opt-in fixed tasks. Personal noncommercial preview.",
+  "version": "0.1.0-rc.1",
+  "repository": {
+    "url": "https://github.com/awkh1314/awkh-mcp-personal",
+    "source": "github",
+    "id": "1516290890"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "awkh-mcp-personal",
+      "version": "0.1.0rc1",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "named",
+          "name": "--root",
+          "description": "Absolute path of a dedicated, existing local workspace (not your home or drive root).",
+          "format": "filepath",
+          "isRequired": true
+        }
+      ]
+    }
+  ]
+}

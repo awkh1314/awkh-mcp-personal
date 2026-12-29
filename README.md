@@ -1,5 +1,7 @@
 # AWKH MCP Personal Edition
 
+<!-- mcp-name: io.github.awkh1314/awkh-mcp-personal -->
+
 **Let your AI assistant inspect your computer without a cloud control plane.**
 
 [简体中文](README.zh-CN.md) · [Security](SECURITY.md) · [License](LICENSE)

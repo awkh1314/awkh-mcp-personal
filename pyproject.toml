@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,10 +8,18 @@ version = "0.1.0rc1"
 description = "AWKH MCP standalone personal local tools"
 requires-python = ">=3.11"
 dependencies = ["mcp==1.29.0", "psutil==7.2.2"]
-license = {file = "LICENSE"}
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE"]
+readme = "README.pypi.md"
+
+[project.urls]
+Homepage = "https://github.com/awkh1314/awkh-mcp-personal"
+Repository = "https://github.com/awkh1314/awkh-mcp-personal"
+Issues = "https://github.com/awkh1314/awkh-mcp-personal/issues"
 
 [project.scripts]
 awkh-personal = "awkh_personal.server:main"
+awkh-mcp-personal = "awkh_personal.server:main"
 
 [tool.setuptools.packages.find]
 include = ["awkh_personal*"]
