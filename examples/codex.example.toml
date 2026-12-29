@@ -1,0 +1,3 @@
+[mcp_servers.awkh-personal]
+command = "/absolute/path/to/awkh-mcp-personal/.venv/bin/python"
+args = ["-m", "awkh_personal", "--root", "/absolute/path/to/workspace"]
